@@ -1,4 +1,4 @@
-<h1 align="center"><b>Hi, I'm Diana Peñas</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="" /></h1>
+<h1 align="center"><b>Hi, I'm Diana</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="" /></h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter+Tight&weight=600&size=25&color=A93900&center=true&vCenter=true&width=600&height=100&lines=Technical+SEO;Local+SEO;Tech+SEO+Consultant;SEO+Analytics;Project+Management;Self-taught;Cloud+Computing+Enthusiast" alt="Technical SEO, Local SEO, Tech SEO Consultant, SEO Analytics, Project Management, Self-taught, Cloud Computing Enthusiast" />
