@@ -42,7 +42,6 @@ Welcome to my GitHub! I'm the founder of **[DidiFlash](https://didiflash.com)**,
 ![Make](https://img.shields.io/badge/Make-%236D00CC.svg?style=for-the-badge&logo=make&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-%2321759B.svg?style=for-the-badge&logo=wordpress&logoColor=white)
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-%2396588A.svg?style=for-the-badge&logo=woocommerce&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-%2334A853.svg?style=for-the-badge&logo=googlesheets&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-%23217346.svg?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-%23F38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white)
