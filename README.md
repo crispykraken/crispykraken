@@ -1,14 +1,7 @@
 <h1 align="center"><b>Hi, I'm Diana Peñas</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="" /></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=25&color=A93900&center=true&vCenter=true&width=600&height=100&lines=Technical+SEO,;Local+SEO,;Tech+SEO+Consultant,;SEO+Analytics,;Project+Management,;Self-taught." alt="Technical SEO, Local SEO, Tech SEO Consultant, SEO Analytics, Project Management, Self-taught" />
-</p>
-
-<p align="center">
-  <a href="https://didiflash.com"><img src="https://img.shields.io/badge/didiflash.com-A93900?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/dianapenas/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/didiflash_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:support@didiflash.com"><img src="https://img.shields.io/badge/Email-00E5FF?style=for-the-badge&logo=maildotru&logoColor=black" alt="Email" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter+Tight&weight=600&size=25&color=A93900&center=true&vCenter=true&width=600&height=100&lines=Technical+SEO;Local+SEO;Tech+SEO+Consultant;SEO+Analytics;Project+Management;Self-taught;Cloud+Computing+Enthusiast" alt="Technical SEO, Local SEO, Tech SEO Consultant, SEO Analytics, Project Management, Self-taught, Cloud Computing Enthusiast" />
 </p>
 
 Welcome to my GitHub! I'm the founder of **[DidiFlash](https://didiflash.com)**, where I help businesses get found on Google and in AI search.
