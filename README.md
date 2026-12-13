@@ -30,12 +30,16 @@ Welcome to my GitHub! I'm the founder of **[DidiFlash](https://didiflash.com)**,
 <p align="center">
 
 ![Search Console](https://img.shields.io/badge/Search_Console-%234285F4.svg?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
+![Bing Webmaster Tools](https://img.shields.io/badge/Bing_Webmaster_Tools-%23008373.svg?style=for-the-badge&logo=microsoftbing&logoColor=white)
+![Microsoft Clarity](https://img.shields.io/badge/Microsoft_Clarity-%230078D4.svg?style=for-the-badge&logo=microsoft&logoColor=white)
 ![GA4](https://img.shields.io/badge/GA4-%23E37400.svg?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![Tag Manager](https://img.shields.io/badge/Tag_Manager-%23246FDB.svg?style=for-the-badge&logo=googletagmanager&logoColor=white)
 ![Business Profile](https://img.shields.io/badge/Business_Profile-%234285F4.svg?style=for-the-badge&logo=google&logoColor=white)
 ![Semrush](https://img.shields.io/badge/Semrush-%23FF642D.svg?style=for-the-badge&logo=semrush&logoColor=white)
 ![Ahrefs](https://img.shields.io/badge/Ahrefs-%23054ADA.svg?style=for-the-badge)
 ![Screaming Frog](https://img.shields.io/badge/Screaming_Frog-%236DB33F.svg?style=for-the-badge)
+![Yoast SEO](https://img.shields.io/badge/Yoast_SEO-%23A4286A.svg?style=for-the-badge&logo=yoast&logoColor=white)
+![Rank Math](https://img.shields.io/badge/Rank_Math-%234B53BC.svg?style=for-the-badge)
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-%23F44B21.svg?style=for-the-badge&logo=lighthouse&logoColor=white)
 ![PageSpeed Insights](https://img.shields.io/badge/PageSpeed_Insights-%234285F4.svg?style=for-the-badge&logo=pagespeedinsights&logoColor=white)
 ![HubSpot](https://img.shields.io/badge/HubSpot-%23FF7A59.svg?style=for-the-badge&logo=hubspot&logoColor=white)
