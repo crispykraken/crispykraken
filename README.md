@@ -6,24 +6,6 @@
 
 Welcome to my GitHub! I'm the founder of **[DidiFlash](https://didiflash.com)**, where I help businesses get found on Google and in AI search.
 
-- 🔍 I work on **technical SEO**: crawling, indexing, Core Web Vitals and structured data.
-- 🤖 Into **AI search** right now: how ChatGPT, Gemini, Perplexity, Claude, Copilot and Google's AI answers read a site (AEO and GEO).
-- 📊 I set up **GA4, Search Console and Tag Manager** so you can measure what matters.
-- 🌎 I work in **English and Spanish**.
-- 🚧 Building in public: an open-source **AI crawler checker** (robots.txt + llms.txt), coming soon.
-- 💡 My rule: *fix what's broken first, then build to rank.* No ranking promises.
-
-## 🔧 <b>What I do</b>
-
-| | |
-|---|---|
-| 🩺 **Technical SEO audits** | Crawlability, indexing, Core Web Vitals, structured data |
-| 🤖 **AI search optimization** | Helping AI assistants understand and cite a site |
-| 🔑 **Keyword research** | Search demand, intent and competitor gaps |
-| ✍️ **Content and on-page SEO** | Pages that answer what people search for |
-| 📍 **Local SEO** | Google Business Profile and local pages |
-| 📊 **Analytics** | GA4, Search Console, Tag Manager |
-| 🌐 **SEO-ready websites** | Small business sites built right from day one |
 
 ## <img src="spark.svg" width="25" alt="" /> <b>Skills</b>
 
