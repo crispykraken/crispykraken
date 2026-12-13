@@ -4,8 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter+Tight&weight=600&size=25&color=A93900&center=true&vCenter=true&width=600&height=100&lines=Technical+SEO;Local+SEO;Tech+SEO+Consultant;SEO+Analytics;Project+Management;Self-taught;Cloud+Computing+Enthusiast" alt="Technical SEO, Local SEO, Tech SEO Consultant, SEO Analytics, Project Management, Self-taught, Cloud Computing Enthusiast" />
 </p>
 
-Welcome to my GitHub! I'm the founder of **[DidiFlash](https://didiflash.com)**, where I help businesses get found on Google and in AI search.
-
+Welcome to my GitHub! I'm a self-taught SEO nerd, always learning something new. Here's where I keep my experiments.
 
 ## <img src="spark.svg" width="25" alt="" /> <b>Skills</b>
 
